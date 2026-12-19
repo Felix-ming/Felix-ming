@@ -3,6 +3,16 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E293B,100:334155&height=200&section=header&text=Welcome%20%F0%9F%91%8B&fontSize=48&fontColor=F8FAFC" alt="header" />
 </p>
 
+<!-- ABOUT -->
+## About Me
+
+Hi，我是 Felix-ming 👋
+
+- **后端能力**：熟悉 Spring Boot、FastAPI，具备高并发调度、任务重试、幂等处理和微服务实践经验。
+- **产品品味**：关注用户路径、交互细节和体验一致性，能在业务价值、技术成本与交付节奏之间做取舍。
+- **需求拆解**：能将业务目标拆分为可验证的功能、接口与验收标准，并推动方案落地。
+- **其他**：持有 AWS SAA 认证，具备 AI Agent、RAG 和可观测性相关实践。
+
 <!-- SOCIAL -->
 <p align="center">
   <a href="https://github.com/Felix-ming">
