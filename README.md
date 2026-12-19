@@ -46,13 +46,6 @@
 - [OpenAPI Generator](https://github.com/OpenAPITools/openapi-generator) - PR #25148
 - [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) - PR #15403
 
-## Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Felix-ming&show_icons=true&theme=default&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Felix-ming&layout=compact&hide_border=true" alt="Top Languages" />
-</p>
-
 <!-- FOOTER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E293B,100:334155&height=80&section=footer" alt="footer" />
