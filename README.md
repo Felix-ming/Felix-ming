@@ -47,7 +47,7 @@ Hi，我是 Felix-ming 👋
 
 - **[NexusAgent](https://github.com/Felix-ming/NexusAgent)** - 企业级 AI Agent Harness 运行时平台：沙箱执行、上下文压缩、跨会话记忆与子代理编排。
 - **[industry-information-assistant](https://github.com/Felix-ming/industry-information-assistant)** - AI 行业信息深度研究助手：多 Agent 研究、Text2SQL、RAG 检索与数据可视化。
-- **[easylive-cloud](https://github.com/Felix-ming/easylive-cloud)** - 基于 Spring Cloud 的在线直播平台微服务后端。
+- **[easylive-cloud](https://github.com/Felix-ming/easylive-cloud)** - 对标 B 站的视频社区平台微服务后端。
 - **[yu-picture-backend-ddd](https://github.com/Felix-ming/yu-picture-backend-ddd)** - 图片分享平台后端，DDD 分层架构。
 
 ## Open Source
